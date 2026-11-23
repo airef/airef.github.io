@@ -27625,6 +27625,14 @@ var bugsArray = [ {
 //	sns: [],
 // 	description: ""
 // }, {
+	name: "fe-filter-garrisoned doesn't work for allies",
+	date: "Nov 17, 2026",
+	link: "<a href=\"https://discord.com/channels/485565215161843714/925409493792202813/1572242140652634123\">Link</a>",
+	commands: [cFeFilterGarrisoned, cUpFindRemote, cUpFindStatusRemote],
+	parameters: [],
+	sns: [],
+	description: "fe-filter-garrison is ignored for DUC searches of allied units, so DUC searches of ally objects will only search as if (fe-filter-garrisoned c: 0) was used, which excludes garrisoned units."
+}, {
 	name: "MapType constants incorrectly defined for AIs",
 	date: "Nov 4, 2026",
 	link: "<a href=\"https://discord.com/channels/485565215161843714/925409493792202813/1567605015030530160\">Link</a>",
