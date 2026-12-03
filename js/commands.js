@@ -13109,7 +13109,7 @@ cPlayersScore.complexity = "Low";
 
 //players-stance
 cPlayersStance.shortDescription = "Checks if the given player's diplomatic stance toward the computer player matches the given stance.";
-cPlayersStance.description = "Checks if the given player's diplomatic stance toward the computer player matches the give stance, either ally, neutral, or enemy. To check our stance toward another player, use " + cStanceToward.getLink() + ".</p><p>The fact allows \"focus-player\", \"target-player\", and \"any\"/\"every\" wildcard parameters for " + pPlayerNumber.getLink() + ". It also allows for scenario-player-# and lobby-player-#, where # is between 1 and 8. scenario-player-# refers to the player color (where red = scenario-player-2), and lobby-player-# refers to the player slot (where the lobby host or human player playing a single player campaign is always lobby-player-1).";
+cPlayersStance.description = "Checks if the given player's diplomatic stance toward the computer player matches the given stance, either ally, neutral, or enemy. To check our stance toward another player, use " + cStanceToward.getLink() + ".</p><p>The fact allows \"focus-player\", \"target-player\", and \"any\"/\"every\" wildcard parameters for " + pPlayerNumber.getLink() + ". It also allows for scenario-player-# and lobby-player-#, where # is between 1 and 8. scenario-player-# refers to the player color (where red = scenario-player-2), and lobby-player-# refers to the player slot (where the lobby host or human player playing a single player campaign is always lobby-player-1).";
 cPlayersStance.commandParameters = [ {
 	nameLink: pPlayerNumber.getLink(),
 	name: "PlayerNumber",
